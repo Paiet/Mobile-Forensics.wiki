@@ -20,12 +20,12 @@ External Memory: It includes data stored in SD card, MiniSD Card, MicroSD, etc. 
 
 ## What are the components of a cellular network?
 
-Mobile Switching Center (MSC): the switching system for the cellular network
-Base Transceiver Station (BTS): radio transceiver equipment that communicates with mobile phones
-Base Station Controller (BSC): manages the transceiver’s equipment and performs channel assignment
-BSS: Base Station Subsystem is responsible for managing the radio network and is controlled by the Mobile service switching center (MSC). It consists of the elements BSC (Base Station controller), BTS (Base Transceiver Station), and TC (Transcoder)
-Home Location Register (HLR): It is the database at MSC. It is the central repository system for subscriber data and service information
-Visitor Location Register (VLR): It is the database used in conjunction with the HLR for mobile phones roaming outside their service area
+1. Mobile Switching Center (MSC): the switching system for the cellular network
+2. Base Transceiver Station (BTS): radio transceiver equipment that communicates with mobile phones
+3. Base Station Controller (BSC): manages the transceiver’s equipment and performs channel assignment
+4. BSS: Base Station Subsystem is responsible for managing the radio network and is controlled by the Mobile service switching center (MSC). It consists of the elements BSC (Base Station controller), BTS (Base Transceiver Station), and TC (Transcoder)
+5. Home Location Register (HLR): It is the database at MSC. It is the central repository system for subscriber data and service information
+6. Visitor Location Register (VLR): It is the database used in conjunction with the HLR for mobile phones roaming outside their service area
 How many different cell network types are there?
 
 Code Division Multiple Access (CDMA)
